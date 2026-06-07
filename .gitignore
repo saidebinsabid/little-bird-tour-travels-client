@@ -7,8 +7,6 @@ out/
 build/
 
 # Environment — never commit real values (keep .env.local.example)
-.env
-.env.*
 !.env.local.example
 
 # Vercel
@@ -18,3 +16,4 @@ build/
 *.log
 npm-debug.log*
 .DS_Store
+config.bat
